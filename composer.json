@@ -23,8 +23,9 @@
     ],
     "require": {
         "php": "^8.2",
-        "sylius/paypal-plugin": "^2.0",
+        "friendsofsylius/sylius-import-export-plugin": "^0.28.0",
         "sylius/mollie-plugin": "^3.0",
+        "sylius/paypal-plugin": "^2.0",
         "sylius/sylius": "~2.0.8",
         "symfony/dotenv": "^6.4 || ^7.1",
         "symfony/flex": "^2.4",
