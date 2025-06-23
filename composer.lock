@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e16a88f79116bc5b0275b86d5be2eca9",
+    "content-hash": "853dc8ccbb6f23c15c722b68d68e7237",
     "packages": [
         {
             "name": "alcohol/iso4217",
@@ -383,25 +383,25 @@
         },
         {
             "name": "api-platform/hydra",
-            "version": "v4.1.10",
+            "version": "v4.1.17",
             "source": {
                 "type": "git",
                 "url": "https://github.com/api-platform/hydra.git",
-                "reference": "2689b6e7ec21d8261d8e4a1deb61598c4a898830"
+                "reference": "8a521a1d4a7d377dd3a7cf6d51520a8e2762d9f0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/api-platform/hydra/zipball/2689b6e7ec21d8261d8e4a1deb61598c4a898830",
-                "reference": "2689b6e7ec21d8261d8e4a1deb61598c4a898830",
+                "url": "https://api.github.com/repos/api-platform/hydra/zipball/8a521a1d4a7d377dd3a7cf6d51520a8e2762d9f0",
+                "reference": "8a521a1d4a7d377dd3a7cf6d51520a8e2762d9f0",
                 "shasum": ""
             },
             "require": {
-                "api-platform/documentation": "^4.1",
-                "api-platform/json-schema": "^4.1",
-                "api-platform/jsonld": "^4.1",
-                "api-platform/metadata": "^4.1",
-                "api-platform/serializer": "^4.1",
-                "api-platform/state": "^4.1",
+                "api-platform/documentation": "^4.1.11",
+                "api-platform/json-schema": "^4.1.11",
+                "api-platform/jsonld": "^4.1.11",
+                "api-platform/metadata": "^4.1.11",
+                "api-platform/serializer": "^4.1.11",
+                "api-platform/state": "^4.1.11",
                 "php": ">=8.2",
                 "symfony/web-link": "^6.4 || ^7.1"
             },
@@ -424,6 +424,7 @@
                 },
                 "branch-alias": {
                     "dev-3.4": "3.4.x-dev",
+                    "dev-4.1": "4.1.x-dev",
                     "dev-main": "4.2.x-dev"
                 }
             },
@@ -461,9 +462,9 @@
                 "rest"
             ],
             "support": {
-                "source": "https://github.com/api-platform/hydra/tree/v4.1.10"
+                "source": "https://github.com/api-platform/hydra/tree/v4.1.17"
             },
-            "time": "2025-05-19T08:39:54+00:00"
+            "time": "2025-06-06T14:56:47+00:00"
         },
         {
             "name": "api-platform/json-schema",
@@ -546,26 +547,26 @@
         },
         {
             "name": "api-platform/jsonld",
-            "version": "v4.1.0",
+            "version": "v4.1.17",
             "source": {
                 "type": "git",
                 "url": "https://github.com/api-platform/jsonld.git",
-                "reference": "0f5e67e3bbbc8f7522ec3d4df3e72c0762711aed"
+                "reference": "f9450e0ed2218a3f7fe32041172135514591c74d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/api-platform/jsonld/zipball/0f5e67e3bbbc8f7522ec3d4df3e72c0762711aed",
-                "reference": "0f5e67e3bbbc8f7522ec3d4df3e72c0762711aed",
+                "url": "https://api.github.com/repos/api-platform/jsonld/zipball/f9450e0ed2218a3f7fe32041172135514591c74d",
+                "reference": "f9450e0ed2218a3f7fe32041172135514591c74d",
                 "shasum": ""
             },
             "require": {
-                "api-platform/metadata": "^4.1",
-                "api-platform/serializer": "^4.1",
-                "api-platform/state": "^4.1",
+                "api-platform/metadata": "^4.1.11",
+                "api-platform/serializer": "^4.1.11",
+                "api-platform/state": "^4.1.11",
                 "php": ">=8.2"
             },
             "require-dev": {
-                "phpunit/phpunit": "^11.2"
+                "phpunit/phpunit": "11.5.x-dev"
             },
             "type": "library",
             "extra": {
@@ -578,6 +579,7 @@
                 },
                 "branch-alias": {
                     "dev-3.4": "3.4.x-dev",
+                    "dev-4.1": "4.1.x-dev",
                     "dev-main": "4.2.x-dev"
                 }
             },
@@ -617,9 +619,9 @@
                 "rest"
             ],
             "support": {
-                "source": "https://github.com/api-platform/jsonld/tree/v4.1.0"
+                "source": "https://github.com/api-platform/jsonld/tree/v4.1.17"
             },
-            "time": "2025-02-28T10:08:08+00:00"
+            "time": "2025-06-19T10:12:21+00:00"
         },
         {
             "name": "api-platform/metadata",
@@ -988,29 +990,29 @@
         },
         {
             "name": "api-platform/symfony",
-            "version": "v4.1.10",
+            "version": "v4.1.17",
             "source": {
                 "type": "git",
                 "url": "https://github.com/api-platform/symfony.git",
-                "reference": "ddc11da86823cb487c36b5e3a6cdeca4690412a4"
+                "reference": "89a5e6116ac1ecd5ef30017decedf5cb66b5b32c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/api-platform/symfony/zipball/ddc11da86823cb487c36b5e3a6cdeca4690412a4",
-                "reference": "ddc11da86823cb487c36b5e3a6cdeca4690412a4",
+                "url": "https://api.github.com/repos/api-platform/symfony/zipball/89a5e6116ac1ecd5ef30017decedf5cb66b5b32c",
+                "reference": "89a5e6116ac1ecd5ef30017decedf5cb66b5b32c",
                 "shasum": ""
             },
             "require": {
-                "api-platform/documentation": "^4.1",
-                "api-platform/http-cache": "^4.1",
-                "api-platform/hydra": "^4.1",
-                "api-platform/json-schema": "^4.1",
-                "api-platform/jsonld": "^4.1",
-                "api-platform/metadata": "^4.1",
-                "api-platform/openapi": "^4.1",
-                "api-platform/serializer": "^4.1",
-                "api-platform/state": "^4.1",
-                "api-platform/validator": "^4.1",
+                "api-platform/documentation": "^4.1.11",
+                "api-platform/http-cache": "^4.1.11",
+                "api-platform/hydra": "^4.1.11",
+                "api-platform/json-schema": "^4.1.11",
+                "api-platform/jsonld": "^4.1.11",
+                "api-platform/metadata": "^4.1.11",
+                "api-platform/openapi": "^4.1.11",
+                "api-platform/serializer": "^4.1.11",
+                "api-platform/state": "^4.1.11",
+                "api-platform/validator": "^4.1.11",
                 "php": ">=8.2",
                 "symfony/property-access": "^6.4 || ^7.0",
                 "symfony/property-info": "^6.4 || ^7.1",
@@ -1064,6 +1066,7 @@
                 },
                 "branch-alias": {
                     "dev-3.4": "3.4.x-dev",
+                    "dev-4.1": "4.1.x-dev",
                     "dev-main": "4.2.x-dev"
                 }
             },
@@ -1105,9 +1108,9 @@
                 "symfony"
             ],
             "support": {
-                "source": "https://github.com/api-platform/symfony/tree/v4.1.10"
+                "source": "https://github.com/api-platform/symfony/tree/v4.1.17"
             },
-            "time": "2025-05-22T08:55:22+00:00"
+            "time": "2025-06-13T12:57:40+00:00"
         },
         {
             "name": "api-platform/validator",
@@ -2834,62 +2837,50 @@
         },
         {
             "name": "doctrine/orm",
-            "version": "2.20.4",
+            "version": "3.4.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/doctrine/orm.git",
-                "reference": "71550106d491c3f888636b731c805473de3c8583"
+                "reference": "92e2f6db831be44bc041fdfbc49402a063ec33cc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/doctrine/orm/zipball/71550106d491c3f888636b731c805473de3c8583",
-                "reference": "71550106d491c3f888636b731c805473de3c8583",
+                "url": "https://api.github.com/repos/doctrine/orm/zipball/92e2f6db831be44bc041fdfbc49402a063ec33cc",
+                "reference": "92e2f6db831be44bc041fdfbc49402a063ec33cc",
                 "shasum": ""
             },
             "require": {
                 "composer-runtime-api": "^2",
-                "doctrine/cache": "^1.12.1 || ^2.1.1",
-                "doctrine/collections": "^1.5 || ^2.1",
-                "doctrine/common": "^3.0.3",
-                "doctrine/dbal": "^2.13.1 || ^3.2",
+                "doctrine/collections": "^2.2",
+                "doctrine/dbal": "^3.8.2 || ^4",
                 "doctrine/deprecations": "^0.5.3 || ^1",
                 "doctrine/event-manager": "^1.2 || ^2",
                 "doctrine/inflector": "^1.4 || ^2.0",
                 "doctrine/instantiator": "^1.3 || ^2",
-                "doctrine/lexer": "^2 || ^3",
-                "doctrine/persistence": "^2.4 || ^3",
+                "doctrine/lexer": "^3",
+                "doctrine/persistence": "^3.3.1 || ^4",
                 "ext-ctype": "*",
-                "php": "^7.1 || ^8.0",
+                "php": "^8.1",
                 "psr/cache": "^1 || ^2 || ^3",
-                "symfony/console": "^4.2 || ^5.0 || ^6.0 || ^7.0",
-                "symfony/polyfill-php72": "^1.23",
-                "symfony/polyfill-php80": "^1.16"
-            },
-            "conflict": {
-                "doctrine/annotations": "<1.13 || >= 3.0"
+                "symfony/console": "^5.4 || ^6.0 || ^7.0",
+                "symfony/var-exporter": "^6.3.9 || ^7.0"
             },
             "require-dev": {
-                "doctrine/annotations": "^1.13 || ^2",
-                "doctrine/coding-standard": "^9.0.2 || ^13.0",
-                "phpbench/phpbench": "^0.16.10 || ^1.0",
-                "phpstan/extension-installer": "~1.1.0 || ^1.4",
-                "phpstan/phpstan": "~1.4.10 || 2.0.3",
-                "phpstan/phpstan-deprecation-rules": "^1 || ^2",
-                "phpunit/phpunit": "^7.5 || ^8.5 || ^9.6",
+                "doctrine/coding-standard": "^13.0",
+                "phpbench/phpbench": "^1.0",
+                "phpdocumentor/guides-cli": "^1.4",
+                "phpstan/extension-installer": "^1.4",
+                "phpstan/phpstan": "2.0.3",
+                "phpstan/phpstan-deprecation-rules": "^2",
+                "phpunit/phpunit": "^10.4.0",
                 "psr/log": "^1 || ^2 || ^3",
                 "squizlabs/php_codesniffer": "3.12.0",
-                "symfony/cache": "^4.4 || ^5.4 || ^6.4 || ^7.0",
-                "symfony/var-exporter": "^4.4 || ^5.4 || ^6.2 || ^7.0",
-                "symfony/yaml": "^3.4 || ^4.0 || ^5.0 || ^6.0 || ^7.0"
+                "symfony/cache": "^5.4 || ^6.2 || ^7.0"
             },
             "suggest": {
                 "ext-dom": "Provides support for XSD validation for XML mapping files",
-                "symfony/cache": "Provides cache support for Setup Tool with doctrine/cache 2.0",
-                "symfony/yaml": "If you want to use YAML Metadata Mapping Driver"
+                "symfony/cache": "Provides cache support for Setup Tool with doctrine/cache 2.0"
             },
-            "bin": [
-                "bin/doctrine"
-            ],
             "type": "library",
             "autoload": {
                 "psr-4": {
@@ -2930,9 +2921,9 @@
             ],
             "support": {
                 "issues": "https://github.com/doctrine/orm/issues",
-                "source": "https://github.com/doctrine/orm/tree/2.20.4"
+                "source": "https://github.com/doctrine/orm/tree/3.4.1"
             },
-            "time": "2025-06-09T20:24:12+00:00"
+            "time": "2025-06-21T10:44:26+00:00"
         },
         {
             "name": "doctrine/persistence",
@@ -9353,21 +9344,22 @@
         },
         {
             "name": "sylius/sylius",
-            "version": "v2.0.10",
+            "version": "v2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Sylius/Sylius.git",
-                "reference": "bf907f74868bbe4bf20908f88b947c8df0ddf7fd"
+                "reference": "c2808b7bb7f6c4a146fdea8fded0f824021762e8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Sylius/Sylius/zipball/bf907f74868bbe4bf20908f88b947c8df0ddf7fd",
-                "reference": "bf907f74868bbe4bf20908f88b947c8df0ddf7fd",
+                "url": "https://api.github.com/repos/Sylius/Sylius/zipball/c2808b7bb7f6c4a146fdea8fded0f824021762e8",
+                "reference": "c2808b7bb7f6c4a146fdea8fded0f824021762e8",
                 "shasum": ""
             },
             "require": {
-                "api-platform/doctrine-orm": "^4.0.3",
-                "api-platform/symfony": "^4.0.3",
+                "api-platform/doctrine-orm": "^4.1.7",
+                "api-platform/state": "^4.1.7",
+                "api-platform/symfony": "^4.1.7",
                 "babdev/pagerfanta-bundle": "^4.4",
                 "behat/transliterator": "^1.5",
                 "doctrine/collections": "^2.2",
@@ -9378,7 +9370,7 @@
                 "doctrine/event-manager": "^2.0",
                 "doctrine/inflector": "^2.0",
                 "doctrine/migrations": "^3.8",
-                "doctrine/orm": "^2.18",
+                "doctrine/orm": "^2.18 || ^3.3",
                 "doctrine/persistence": "^3.3",
                 "egulias/email-validator": "^4.0",
                 "ext-dom": "*",
@@ -9430,70 +9422,66 @@
                 "sylius/resource": "^1.12",
                 "sylius/resource-bundle": "^1.12",
                 "sylius/theme-bundle": "^2.4",
-                "sylius/twig-extra": "^0.6",
-                "sylius/twig-hooks": "^0.6",
-                "symfony/asset": "^6.4 || ^7.1",
+                "sylius/twig-extra": "^0.8",
+                "sylius/twig-hooks": "^0.8",
+                "symfony/asset": "^6.4 || ^7.2",
                 "symfony/cache-contracts": "^3.5",
-                "symfony/clock": "^6.4 || ^7.1",
-                "symfony/config": "^6.4 || ^7.1",
-                "symfony/console": "^6.4.1 || ^7.1",
-                "symfony/dependency-injection": "^6.4.1 || ^7.1",
+                "symfony/clock": "^6.4 || ^7.2",
+                "symfony/config": "^6.4 || ^7.2",
+                "symfony/console": "^6.4.1 || ^7.2",
+                "symfony/dependency-injection": "^6.4.1 || ^7.2",
                 "symfony/deprecation-contracts": "^3.5",
-                "symfony/doctrine-bridge": "^6.4 || ^7.1",
-                "symfony/doctrine-messenger": "^6.4.1 || ^7.1",
-                "symfony/event-dispatcher": "^6.4 || ^7.1",
-                "symfony/expression-language": "^6.4 || ^7.1",
-                "symfony/filesystem": "^6.4 || ^7.1",
-                "symfony/finder": "^6.4 || ^7.1",
-                "symfony/form": "^6.4.1 || ^7.1",
-                "symfony/framework-bundle": "^6.4.1 || ^7.1",
-                "symfony/http-client": "^6.4 || ^7.1",
-                "symfony/http-foundation": "^6.4 || ^7.1",
-                "symfony/http-kernel": "^6.4.1 || ^7.1",
-                "symfony/intl": "^6.4 || ^7.1",
-                "symfony/mailer": "^6.4 || ^7.1",
-                "symfony/messenger": "^6.4 || ^7.1",
+                "symfony/doctrine-bridge": "^6.4 || ^7.2",
+                "symfony/doctrine-messenger": "^6.4.1 || ^7.2",
+                "symfony/event-dispatcher": "^6.4 || ^7.2",
+                "symfony/expression-language": "^6.4 || ^7.2",
+                "symfony/filesystem": "^6.4 || ^7.2",
+                "symfony/finder": "^6.4 || ^7.2",
+                "symfony/form": "^6.4.1 || ^7.2",
+                "symfony/framework-bundle": "^6.4.1 || ^7.2",
+                "symfony/http-client": "^6.4 || ^7.2",
+                "symfony/http-foundation": "^6.4 || ^7.2",
+                "symfony/http-kernel": "^6.4.1 || ^7.2",
+                "symfony/intl": "^6.4 || ^7.2",
+                "symfony/mailer": "^6.4 || ^7.2",
+                "symfony/messenger": "^6.4 || ^7.2",
                 "symfony/monolog-bundle": "^3.8.0",
-                "symfony/options-resolver": "^6.4 || ^7.1",
-                "symfony/password-hasher": "^6.4 || ^7.1",
+                "symfony/options-resolver": "^6.4 || ^7.2",
+                "symfony/password-hasher": "^6.4 || ^7.2",
                 "symfony/polyfill-iconv": "^1.31",
                 "symfony/polyfill-intl-icu": "^1.31",
                 "symfony/polyfill-mbstring": "^1.31",
-                "symfony/process": "^6.4 || ^7.1",
-                "symfony/property-access": "^6.4 || ^7.1",
-                "symfony/property-info": "^6.4 || ^7.1",
-                "symfony/proxy-manager-bridge": "^6.4 || ^7.1",
-                "symfony/routing": "^6.4.1 || ^7.1",
-                "symfony/security-bundle": "^6.4 || ^7.1",
-                "symfony/security-core": "^6.4 || ^7.1",
-                "symfony/security-csrf": "^6.4 || ^7.1",
-                "symfony/security-http": "^6.4 || ^7.1",
-                "symfony/serializer": "^6.4 || ^7.1",
+                "symfony/process": "^6.4 || ^7.2",
+                "symfony/property-access": "^6.4 || ^7.2",
+                "symfony/property-info": "^6.4 || ^7.2",
+                "symfony/proxy-manager-bridge": "^6.4 || ^7.2",
+                "symfony/routing": "^6.4.1 || ^7.2",
+                "symfony/security-bundle": "^6.4 || ^7.2",
+                "symfony/security-core": "^6.4 || ^7.2",
+                "symfony/security-csrf": "^6.4 || ^7.2",
+                "symfony/security-http": "^6.4 || ^7.2",
+                "symfony/serializer": "^6.4 || ^7.2",
                 "symfony/service-contracts": "^3.5",
                 "symfony/stimulus-bundle": "^2.20",
-                "symfony/string": "^6.4 || ^7.1",
-                "symfony/translation": "^6.4 || ^7.1",
+                "symfony/string": "^6.4 || ^7.2",
+                "symfony/translation": "^6.4 || ^7.2",
                 "symfony/translation-contracts": "^3.3",
-                "symfony/twig-bundle": "^6.4 || ^7.1",
-                "symfony/uid": "^6.4 || ^7.1",
+                "symfony/twig-bundle": "^6.4 || ^7.2",
+                "symfony/uid": "^6.4 || ^7.2",
                 "symfony/ux-autocomplete": "^2.20",
                 "symfony/ux-icons": "^2.20",
                 "symfony/ux-live-component": "^2.20",
                 "symfony/ux-twig-component": "^2.20",
-                "symfony/validator": "^6.4 || ^7.1",
+                "symfony/validator": "^6.4 || ^7.2",
                 "symfony/webpack-encore-bundle": "^2.2",
-                "symfony/workflow": "^6.4 || ^7.1",
-                "symfony/yaml": "^6.4 || ^7.1",
+                "symfony/workflow": "^6.4 || ^7.2",
+                "symfony/yaml": "^6.4 || ^7.2",
                 "symfonycasts/dynamic-forms": "^0.1",
                 "twig/extra-bundle": "^3.13",
                 "twig/intl-extra": "^3.13",
                 "twig/string-extra": "^3.13",
                 "twig/twig": "^3.14",
                 "webmozart/assert": "^1.11"
-            },
-            "conflict": {
-                "api-platform/jsonld": "^4.1.1",
-                "behat/gherkin": "^4.13.0"
             },
             "replace": {
                 "sylius/addressing": "self.version",
@@ -9539,7 +9527,7 @@
                 "sylius/user-bundle": "self.version"
             },
             "require-dev": {
-                "behat/behat": "^3.14",
+                "behat/behat": "^3.22",
                 "behat/mink-selenium2-driver": "^1.7",
                 "consolidation/robo": "^4.0 || ^5.0",
                 "dbrekelmans/bdi": "^1.3",
@@ -9552,35 +9540,35 @@
                 "friends-of-behat/mink-debug-extension": "^2.1",
                 "friends-of-behat/mink-extension": "^2.7",
                 "friends-of-behat/page-object-extension": "^0.3",
-                "friends-of-behat/symfony-extension": "^2.6",
+                "friends-of-behat/symfony-extension": "^2.6.2",
                 "friends-of-behat/variadic-extension": "^1.6",
                 "hwi/oauth-bundle": "^2.2",
-                "jangregor/phpstan-prophecy": "^1.0",
+                "jangregor/phpstan-prophecy": "^2.0",
                 "lchrusciel/api-test-case": "^5.3",
                 "matthiasnoback/symfony-config-test": "^5.1",
                 "matthiasnoback/symfony-dependency-injection-test": "^5.1",
                 "mikey179/vfsstream": "^1.6",
                 "mockery/mockery": "^1.6",
                 "nyholm/psr7": "^1.8",
-                "phparkitect/phparkitect": "^0.3",
-                "phpspec/phpspec": "^7.5",
+                "phparkitect/phparkitect": "^0.6",
                 "phpspec/prophecy-phpunit": "^2.2",
-                "phpstan/phpstan": "^1.12",
-                "phpstan/phpstan-doctrine": "^1.5",
-                "phpstan/phpstan-symfony": "^1.4",
-                "phpstan/phpstan-webmozart-assert": "^1.2",
-                "phpunit/phpunit": "^9.5",
+                "phpstan/extension-installer": "^1.4",
+                "phpstan/phpstan": "^2.0",
+                "phpstan/phpstan-doctrine": "^2.0",
+                "phpstan/phpstan-symfony": "^2.0",
+                "phpstan/phpstan-webmozart-assert": "^2.0",
+                "phpunit/phpunit": "^10.5",
                 "psr/event-dispatcher": "^1.0",
-                "rector/rector": "^1.2.6",
+                "rector/rector": "^2.0",
                 "robertfausk/behat-panther-extension": "^1.1",
                 "sylius-labs/coding-standard": "^4.4",
                 "sylius-labs/suite-tags-extension": "~0.2",
-                "symfony/browser-kit": "^6.4 || ^7.1",
-                "symfony/debug-bundle": "^6.4 || ^7.1",
-                "symfony/dotenv": "^6.4 || ^7.1",
+                "symfony/browser-kit": "^6.4 || ^7.2",
+                "symfony/debug-bundle": "^6.4 || ^7.2",
+                "symfony/dotenv": "^6.4 || ^7.2",
                 "symfony/flex": "^2.4",
-                "symfony/runtime": "^6.4 || ^7.1",
-                "symfony/web-profiler-bundle": "^6.4 || ^7.1",
+                "symfony/runtime": "^6.4 || ^7.2",
+                "symfony/web-profiler-bundle": "^6.4 || ^7.2",
                 "symplify/monorepo-builder": "^11.0"
             },
             "suggest": {
@@ -9594,7 +9582,7 @@
             "type": "library",
             "extra": {
                 "symfony": {
-                    "require": "~7.2.0",
+                    "require": "^7.2",
                     "allow-contrib": false
                 },
                 "branch-alias": {
@@ -9611,8 +9599,6 @@
                 "exclude-from-classmap": [
                     "src/Sylius/*/*/Tests/",
                     "src/Sylius/Component/Core/Test/Tests/",
-                    "src/Sylius/*/*/spec/",
-                    "src/Sylius/*/*/disabledSpec/",
                     "src/Sylius/*/*/test/",
                     "src/Sylius/*/*/phparkitect.php"
                 ]
@@ -9639,7 +9625,7 @@
             "homepage": "https://sylius.com",
             "support": {
                 "issues": "https://github.com/Sylius/Sylius/issues",
-                "source": "https://github.com/Sylius/Sylius/tree/v2.0.10"
+                "source": "https://github.com/Sylius/Sylius/tree/v2.1.2"
             },
             "funding": [
                 {
@@ -9647,7 +9633,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2025-06-17T12:34:23+00:00"
+            "time": "2025-06-17T12:45:42+00:00"
         },
         {
             "name": "sylius/theme-bundle",
@@ -9743,16 +9729,16 @@
         },
         {
             "name": "sylius/twig-extra",
-            "version": "v0.6.1",
+            "version": "v0.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Sylius/TwigExtra.git",
-                "reference": "3555e6948d1e2ac4179cd47e852881cc0b8ede08"
+                "reference": "666dfa5940b6b990263339e69a9ee70869f177c9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Sylius/TwigExtra/zipball/3555e6948d1e2ac4179cd47e852881cc0b8ede08",
-                "reference": "3555e6948d1e2ac4179cd47e852881cc0b8ede08",
+                "url": "https://api.github.com/repos/Sylius/TwigExtra/zipball/666dfa5940b6b990263339e69a9ee70869f177c9",
+                "reference": "666dfa5940b6b990263339e69a9ee70869f177c9",
                 "shasum": ""
             },
             "require": {
@@ -9781,7 +9767,7 @@
                     "require": "7.1.*"
                 },
                 "branch-alias": {
-                    "dev-main": "0.7-dev"
+                    "dev-main": "0.8-dev"
                 }
             },
             "autoload": {
@@ -9806,22 +9792,28 @@
             "description": "Additional Twig extensions for your Symfony projects",
             "support": {
                 "issues": "https://github.com/Sylius/TwigExtra/issues",
-                "source": "https://github.com/Sylius/TwigExtra/tree/v0.6.1"
+                "source": "https://github.com/Sylius/TwigExtra/tree/v0.8.1"
             },
-            "time": "2024-12-13T07:06:36+00:00"
+            "funding": [
+                {
+                    "url": "https://github.com/sylius",
+                    "type": "github"
+                }
+            ],
+            "time": "2025-04-25T07:44:53+00:00"
         },
         {
             "name": "sylius/twig-hooks",
-            "version": "v0.6.1",
+            "version": "v0.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Sylius/TwigHooks.git",
-                "reference": "7001a37a50b3c06d639b8a5e7fa8844564aa8260"
+                "reference": "7988f4671933910d87b4e2b98cb32179cd80d60b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Sylius/TwigHooks/zipball/7001a37a50b3c06d639b8a5e7fa8844564aa8260",
-                "reference": "7001a37a50b3c06d639b8a5e7fa8844564aa8260",
+                "url": "https://api.github.com/repos/Sylius/TwigHooks/zipball/7988f4671933910d87b4e2b98cb32179cd80d60b",
+                "reference": "7988f4671933910d87b4e2b98cb32179cd80d60b",
                 "shasum": ""
             },
             "require": {
@@ -9860,7 +9852,7 @@
                     "require": "7.1.*"
                 },
                 "branch-alias": {
-                    "dev-main": "0.7-dev"
+                    "dev-main": "0.8-dev"
                 }
             },
             "autoload": {
@@ -9884,9 +9876,15 @@
             ],
             "description": "Composable Twig layouts",
             "support": {
-                "source": "https://github.com/Sylius/TwigHooks/tree/v0.6.1"
+                "source": "https://github.com/Sylius/TwigHooks/tree/v0.8.1"
             },
-            "time": "2024-12-13T07:06:36+00:00"
+            "funding": [
+                {
+                    "url": "https://github.com/sylius",
+                    "type": "github"
+                }
+            ],
+            "time": "2025-04-25T07:44:53+00:00"
         },
         {
             "name": "symfony/asset",
@@ -20915,12 +20913,12 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {},
+    "stability-flags": [],
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
         "php": "^8.2"
     },
-    "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "platform-dev": [],
+    "plugin-api-version": "2.3.0"
 }
